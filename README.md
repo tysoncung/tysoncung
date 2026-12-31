@@ -35,7 +35,7 @@ I'm testing that in the open. The demo is one small service, written once for No
 
 - **Try them:** Claude Config Switcher is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TysonCung.cc-config-switcher) and [Open VSX](https://open-vsx.org/extension/tysoncung/cc-config-switcher), Loreline runs with `npx @tysoncung/loreline scan`, and GameOn is [live here](https://gameon-coral.vercel.app).
 - **More lists and tools:** [Awesome AI Gadgets](https://github.com/tysoncung/awesome-ai-gadgets) shows what AI hardware really costs, and [Notion Agent Hub](https://github.com/tysoncung/notion-agent-hub) runs AI agents from Notion databases.
-- **Games:** [Treasure Cove](https://www.roblox.com/games/94845747826419) and [Paws and Bubbles Daycare](https://www.roblox.com/games/116146617626130) on Roblox, shipped with an AI agent. [Here's how that works](https://dev.to/tyson_cung/the-engineering-behind-an-ai-agent-that-ships-real-roblox-games-k50).
+- **Game:** [Treasure Cove](https://www.roblox.com/games/94845747826419) on Roblox, shipped with an AI agent. [Here's how that works](https://dev.to/tyson_cung/the-engineering-behind-an-ai-agent-that-ships-real-roblox-games-k50).
 
 ## Open source
 
