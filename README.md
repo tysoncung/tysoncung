@@ -33,6 +33,7 @@ I'm testing that in the open. The demo is one small service, written once for No
 <a href="https://github.com/tysoncung/awesome-vibe-coding"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tysoncung/tysoncung/main/assets/card-awesome-vibe-coding-dark.png"><img alt="Awesome Vibe Coding: more than 270 AI coding tools and resources, sorted, with free options marked." src="https://raw.githubusercontent.com/tysoncung/tysoncung/main/assets/card-awesome-vibe-coding-light.png" width="410"></picture></a>
 </p>
 
+- **Android app:** [Price Lens](https://play.google.com/store/apps/details?id=com.tysoncung.pricelens) shows menu and shop prices in your own currency through the camera. It's free on Google Play.
 - **Try them:** Claude Config Switcher is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=TysonCung.cc-config-switcher) and [Open VSX](https://open-vsx.org/extension/tysoncung/cc-config-switcher), Loreline runs with `npx @tysoncung/loreline scan`, and GameOn is [live here](https://gameon-coral.vercel.app).
 - **More lists and tools:** [Awesome AI Gadgets](https://github.com/tysoncung/awesome-ai-gadgets) shows what AI hardware really costs, and [Notion Agent Hub](https://github.com/tysoncung/notion-agent-hub) runs AI agents from Notion databases.
 - **Game:** [Treasure Cove](https://www.roblox.com/games/94845747826419) on Roblox, shipped with an AI agent. [Here's how that works](https://dev.to/tyson_cung/the-engineering-behind-an-ai-agent-that-ships-real-roblox-games-k50).
